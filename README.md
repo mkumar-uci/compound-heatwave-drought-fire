@@ -2,7 +2,7 @@
 
 Code used to generate the figures in:
 
-Kumar, M., Abatzoglou, J. T., Kalashnikov, D. A., Sadegh, M., & Kolden, C. A. Compound heatwave drought conditions amplify global fire activity. 2026. Accepted for publication at Geophysical Research Letters.
+Kumar, M., Abatzoglou, J. T., Kalashnikov, D. A., Sadegh, M., & Kolden, C. A. (2026). Compound heatwave drought conditions amplify global fire activity. Geophysical Research Letters, 53, e2026GL125286. https://doi.org/10.1029/2026GL125286
 
 ## Data
 
